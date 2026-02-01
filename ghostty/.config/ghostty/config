@@ -1,0 +1,22 @@
+theme = TokyoNight Storm
+# Font
+font-family = JetBrainsMono Nerd Font Mono
+font-size = 12
+
+# Window
+window-decoration = true
+window-theme = dark
+window-inherit-working-directory = true
+
+# Scrollback
+scrollback-limit = 10000
+
+# Selection
+copy-on-select = clipboard
+confirm-close-surface = false
+
+# Mouse
+mouse-hide-while-typing = true
+
+# Disable Cmd+T for new tab
+keybind=cmd+t=

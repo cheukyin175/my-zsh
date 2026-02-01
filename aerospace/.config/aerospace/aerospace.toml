@@ -16,26 +16,22 @@ outer.bottom = 10
 outer.top = 50
 outer.right = 10
 
-# Assign workspaces to monitors
-[workspace-to-monitor-force-assignment]
-1 = 2
-2 = 2
-3 = 1
-4 = 1
-
 # Keybindings
 [mode.main.binding]
 # Workspaces
 alt-1 = 'workspace 1'
 alt-2 = 'workspace 2'
 alt-3 = 'workspace 3'
-alt-4 = 'workspace 4'
+
+alt-t = ['workspace T', 'exec-and-forget open -a Ghostty']
+alt-b = ['workspace B', 'exec-and-forget open -a Google\ Chrome']
 
 # Add node to workspaces
 alt-shift-1 = 'move-node-to-workspace 1'
 alt-shift-2 = 'move-node-to-workspace 2'
 alt-shift-3 = 'move-node-to-workspace 3'
-alt-shift-4 = 'move-node-to-workspace 4'
+alt-shift-b = 'move-node-to-workspace B'
+alt-shift-t = 'move-node-to-workspace T'
 
 # Focus
 alt-h = 'focus left'
@@ -50,13 +46,12 @@ alt-shift-k = 'move up'
 alt-shift-l = 'move right'
 
 # Resize
-alt-minus = 'resize smart -50'
-alt-equal = 'resize smart +50'
+alt-minus = 'resize smart -40'
+alt-equal = 'resize smart +40'
 
 # Layout
 alt-slash = 'layout tiles horizontal vertical'
 alt-comma = 'layout accordion horizontal vertical'
-alt-f = 'fullscreen'
 
 # Monitor
 alt-tab = 'focus-monitor --wrap-around next'

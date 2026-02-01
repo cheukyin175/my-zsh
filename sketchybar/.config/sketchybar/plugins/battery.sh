@@ -1,7 +1,5 @@
 #!/bin/bash
 
-source "$CONFIG_DIR/colors.sh"
-
 BATTERY_INFO="$(pmset -g batt)"
 PERCENTAGE=$(echo "$BATTERY_INFO" | grep -Eo "\d+%" | cut -d% -f1)
 CHARGING=$(echo "$BATTERY_INFO" | grep 'AC Power')
@@ -11,16 +9,15 @@ if [ -z "$PERCENTAGE" ]; then
 fi
 
 case ${PERCENTAGE} in
-  9[0-9]|100) ICON="󰁹"; COLOR=$GREEN ;;
-  [6-8][0-9]) ICON="󰂁"; COLOR=$WHITE ;;
-  [3-5][0-9]) ICON="󰁿"; COLOR=$WHITE ;;
-  [1-2][0-9]) ICON="󰁻"; COLOR=$ORANGE ;;
-  *) ICON="󰁺"; COLOR=$RED ;;
+  9[0-9]|100) ICON="󰁹" ;;
+  [6-8][0-9]) ICON="󰂁" ;;
+  [3-5][0-9]) ICON="󰁿" ;;
+  [1-2][0-9]) ICON="󰁻" ;;
+  *) ICON="󰁺" ;;
 esac
 
 if [[ -n "$CHARGING" ]]; then
   ICON="󰂄"
-  COLOR=$GREEN
 fi
 
-sketchybar --set $NAME icon="$ICON" icon.color=$COLOR label="${PERCENTAGE}%"
+sketchybar --set $NAME icon="$ICON" label="${PERCENTAGE}%"
